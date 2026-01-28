@@ -1,0 +1,8 @@
+dependencies:
+  M5Unified:
+    git: https://github.com/m5stack/M5Unified
+    version: 0.2.13
+  M5GFX:
+    git: https://github.com/m5stack/M5GFX
+    version: 0.2.19
+  
